@@ -1,5 +1,3 @@
-_Images are added in the next days_
-
 ### How to create a Discord Bot
 
 ---
@@ -10,9 +8,8 @@ You need to create a bot at [this](https://discordapp.com/login?redirect_to=%2Fd
    * Click the button "Create Application"
    * Enter a name and description
    * Save all changes
-
-![Create Application](createApplication.png "Create Application") 
-![Create Application 2](createApplication_2.png "Create Application 2") 
+![Create New Application](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/createApplication.png)
+![Create Application 2](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/createApplication_2.png) 
 
 </br>
 
@@ -23,8 +20,8 @@ You need to create a bot at [this](https://discordapp.com/login?redirect_to=%2Fd
   * Tick the 'Requires OAuth2 code' checkbox
   * Save those changes
   
-![Create Bot](createBot.png "Create Bot") 
-![Create Bot 2](createBot_2.png "Create Bot 2") 
+![Create Bot](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/createBot.png) 
+![Create Bot 2](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/createBot_2.png) 
 
 
 3. Generate a 'OAuth2 URL'
@@ -33,14 +30,14 @@ You need to create a bot at [this](https://discordapp.com/login?redirect_to=%2Fd
    * Select at least 'View Channels', 'Connect' and 'Speak' in the upcomming permissions field
    * Open the URL inbetween the to fields, to invite the bot
    
-![Create OAuth](generateOAuth.png "Create OAuth") 
-![Create OAuth 2](generateOAuth_2.png "Create OAuth 2") 
+![Create OAuth](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/generateOAuth.png) 
+![Create OAuth 2](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/generateOAuth_2.png) 
 
      
 4. Invite it
    * Select the Server to join
    * Authorize the bot
    
-![Invite](inviteBot.png "Invite") 
+![Invite](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/inviteBot.png) 
 
 You might also take a look at [this](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) useful instruction
