@@ -4,7 +4,7 @@ This wiki should help in setting up The Discord Soundboard (TDS) and in using it
 
 ## Pages
 
-* Setting up the Bot
+* [Setting up the Bot](Configure-The-Bot)
 * First start of the programm
 * First Overview, important controls
 * All about the settings
