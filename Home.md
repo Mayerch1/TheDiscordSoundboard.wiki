@@ -8,7 +8,7 @@ This wiki should help in setting up The Discord Soundboard (TDS) and in using it
 * First start of the programm
 * First Overview, important controls
 * All about the settings
-* All about the Button-Mode
+* All about the Button Mode
 
 ## Versions
 
