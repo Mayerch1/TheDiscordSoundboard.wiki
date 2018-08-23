@@ -20,7 +20,7 @@ The installed version is delivered with an .msi installer. It will guide you thr
 
 The portable version comes as packed .zip folder. It can only be run with all the delivered files in the same folder as the executable. 
 Be aware that user related data are saved in the filesystem of the executing machine, as long as you don't change it after the first launch in the settings menu.
-Some anti-virus software may delete the portable version as safety measure in consequence of it's spread.
+Some anti-virus software may delete the portable version as safety measure in consequence of it's low spread.
 
 
 
