@@ -1,0 +1,27 @@
+# Welcome to the TheDiscordSoundboard wiki!
+
+This wiki should help in setting up The Discord Soundboard (TDS) and in using it with all its features.
+
+## Pages
+
+* Setting up the Bot
+* First start of the programm
+* All about the settings
+* All about the channel list
+* All about the Button-Mode
+
+## Versions
+
+You can choose between two versions.
+1. Installed Version
+2. Portable Version
+
+The installed version is delivered with an .msi installer. It will guide you through the installation process and is for most users the best way.
+
+The portable version comes as packed .zip folder. It can only be run with all the delivered files in the same folder as the executable. 
+Be aware that user related data are saved in the filesystem of the executing machine, as long as you don't change it after the first launch in the settings menu.
+Some anti-virus software may delete the portable version as safety measure in consequence of it's spread.
+
+
+
+
