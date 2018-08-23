@@ -1,6 +1,6 @@
 # Welcome to the TheDiscordSoundboard wiki!
 
-This wiki should help, in setting up The Discord Soundboard (TDS), and in using it with all its features.
+This wiki should help setting up The Discord Soundboard (TDS) and using it with all its features.
 
 ## Pages
 
