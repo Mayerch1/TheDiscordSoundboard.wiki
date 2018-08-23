@@ -1,3 +1,5 @@
+_Images are added in the next days_
+
 ### How to create a Discord Bot
 
 ---
