@@ -16,7 +16,7 @@ If you enter a valid name, TDS will resolve your avatar at the top-right corner.
 Furthermore it will enable 'auto-join', which let's the Bot always connect to your channel.
 
 ### Token
-Here you need to enter the token gathered by [creating the bot](https://github.com/Mayerch1/TheDiscordSoundboard/wiki/Configure-The-Bot)
+Here you need to enter the token gathered when [creating the bot](https://github.com/Mayerch1/TheDiscordSoundboard/wiki/Configure-The-Bot)
 
 ### Storage Directory
 This specifies the location of the user files.
