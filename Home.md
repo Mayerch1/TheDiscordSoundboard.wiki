@@ -5,9 +5,9 @@ This wiki should help setting up The Discord Soundboard (TDS) and using it with 
 ## Pages
 
 * [Setting up the Bot](Configure-The-Bot)
-* [First start of the programm](First-Startup)
+* [First start of the programm](First-Startup) (TODO)
 * [First Overview, important controls](First-Overview) (TODO)
-* [All about the settings](Settings) (TODO)
+* [All about the settings](Settings)
 * [All about the Button Mode](Button-Mode) (TODO)
 
 ## Versions
