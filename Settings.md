@@ -9,7 +9,7 @@ The ```Application``` contains following settings:
 
 ### Username
 This is your Discord username, not your nickname.
-It is usually located at the bottom-left corner, when clicking on your user.
+It is usually located at the bottom-left corner of Discord, or in the popup when you click on your user (in a voice channel or in the right bar).
 It follows the naming convention ```Name#1234```
 
 If you enter a valid name, TDS will resolve your avatar at the top-right corner.
