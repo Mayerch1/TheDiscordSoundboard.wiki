@@ -18,8 +18,13 @@ In version 2.0.0 it enables you to visit the [Button Mode](https://github.com/Ma
 
 The bottom control bar is divided into three parts
 #### Media Buttons
+You can skip tracks in the queue/playlist and you can pause/resume the stream.
+In addition you can select between repeat off/all/one.
 #### Time Slider
+Here you can sweep through the played track. Due to the buffering of the dicsord server, it will take a short moment until you hear your selection.
 #### Volume Control
+The slider represents the volume from 0 to 100% and is capped by the corresponding slider in the [settings](https://github.com/Mayerch1/TheDiscordSoundboard/wiki/Settings).
+On the left side of the slider, there's a boost button. Please be careful with headset users.
 
 ***
 
