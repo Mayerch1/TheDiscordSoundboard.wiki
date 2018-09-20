@@ -18,5 +18,6 @@ To edit a button you simply need to hover over it, followed by a click on the sm
 
 The button will flip over to reveal its settings.
 Here you can add a file with the file-picker, or by entering the path.
+Clicking the Keyboardbutton will open the [Hotkey Editor](https://github.com/Mayerch1/TheDiscordSoundboard/wiki/Hotkey-Editor).
 
 The two checkboxes at the bottom will overwrite your settings in the [bottom control bar](https://github.com/Mayerch1/TheDiscordSoundboard/wiki/First-Overview#the-bottom-control-bar), when this specific button is played.
