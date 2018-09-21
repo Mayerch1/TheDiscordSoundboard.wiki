@@ -1,8 +1,7 @@
 * [[Home]]
   * [[Configure The Bot]]
-  * [[First Overview]]
   * [[First Startup]]
- 
+  * [[First Overview]]
 * [[Button Mode]]
   * [[Hotkey Editor]]
 * [[Settings]]
