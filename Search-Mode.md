@@ -1,9 +1,9 @@
 ## This feature is not yet released.
 To enter the Search Mode, simply press the magnifying glass on the left sidebar.
-![Navigation](Navigation.png)
+![Navigation](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/SearchMode/Navigation.png)
 
 ### Controls
-![Overview](Overview.png)
+![Overview](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/SearchMode/Overview.png)
 
 ### Replay
 To stream a file, ```double-click``` it, click the ```play button``` or hit the ```enter key``` when selected.
@@ -20,7 +20,7 @@ If you want to apply the same actions a single file, you can use the Context Men
 
 ### Context Menu
 To open the menu, click on the ```three dots``` ore ```right-click``` a file.
-![Context Menu](Context-Menu.png)
+![Context Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/SearchMode/Context-Menu.png)
 
 #### Add to queue
 This will add the file(s) into the priority queue.
