@@ -1,5 +1,3 @@
-The Button Mode is currently (v 2.0.0) the only mode which handles the reply of files.
-
 ![Button Mode](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Button-Mode.png)
 
 ### Overview
