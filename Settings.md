@@ -1,4 +1,4 @@
-To enter the settings menu, press the gearwheel-icon on the left sidebar
+To enter the settings menu, press the gearwheel-icon on the left sidebar.
 ![Enter The Settings Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings.png)
 
 ## Application
@@ -28,3 +28,13 @@ Streaming files with the discord API is very loud.
 For this you can cap the volume to a specific percentage between 0 and 100.
 The default 30% means, that your stream is not getting louder than 30% of the maximum volume.
 (The decimal of this slider (30% -> 0.3) will be multiplied with the decimal of your normal volume slider at the bottom-right corner)
+
+## Files
+
+The ```Files``` contains following settings:
+[insert Image]
+
+### Media-Sources
+
+Here you can define all directories, which should be scanned by the bot.
+All music files within those folders will be shown in the [Search Mode](https://github.com/Mayerch1/TheDiscordSoundboard/wiki/Search-Mode).
