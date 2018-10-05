@@ -1,6 +1,6 @@
 Under construction
 
-On first startup, TDS will launch into the [settings menu](https://github.com/Mayerch1/TheDiscordSoundboard/wiki/Settings).
+On first startup, TDS will launch into the [settings menu](Settings).
 
 Here, you need to enter your ```Token``` and specify your ```Username```.
 
