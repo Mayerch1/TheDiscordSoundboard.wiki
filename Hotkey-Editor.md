@@ -1,7 +1,7 @@
 ### Overview
 
 The Hotkey Editor is used to set hotkeys for the replay of a specific buttons.
-The menu is opened by clicking on the keyboard-icon on the [backside of a button](https://github.com/Mayerch1/TheDiscordSoundboard/wiki/Button-Mode#edit-buttons).
+The menu is opened by clicking on the keyboard-icon on the [backside of a button](Button-Mode#edit-buttons).
 
 ### Controls
 [insert Image]
