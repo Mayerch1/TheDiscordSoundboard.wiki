@@ -3,7 +3,7 @@ To enter the settings menu, press the gearwheel-icon on the left sidebar.
 
 ## Application
 
-The ```Application``` contains following settings:
+```Application``` contains following settings:
 
 ![Application Settings](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings-Application.png)
 
@@ -31,7 +31,7 @@ The default 30% means, that your stream is not getting louder than 30% of the ma
 
 ## Files
 
-The ```Files``` contains following settings:
+```Files``` contains following settings:
 [insert Image]
 
 ### Media-Sources
