@@ -6,6 +6,8 @@
 * [[Button Mode]]
   * [[Hotkey Editor]]
 
+* [[Search Mode]]
+
 * [[Settings]]
 
 
