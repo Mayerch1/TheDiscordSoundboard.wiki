@@ -10,7 +10,7 @@ The UI constist of 3 control panels.
 
 ### The Left Sidebar
 The left sidebar is used to navigate through the application.
-In version 2.0.0 it enables you to visit the [Button Mode](https://github.com/Mayerch1/TheDiscordSoundboard/wiki/Button-Mode), the [Settings](https://github.com/Mayerch1/TheDiscordSoundboard/wiki/Settings) and the About Page. More points are going to be added.
+In version 2.0.0 it enables you to visit the [Button Mode](Button-Mode), the [Settings](Settings) and the About Page. More points are going to be added.
 
 ***
 
@@ -23,7 +23,7 @@ In addition you can select between repeat off/all/one.
 #### Time Slider
 Here you can sweep through the played track. Due to the buffering of the dicsord server, it will take a short moment until you hear your selection.
 #### Volume Control
-The slider represents the volume from 0 to 100% and is capped by the corresponding slider in the [settings](https://github.com/Mayerch1/TheDiscordSoundboard/wiki/Settings).
+The slider represents the volume from 0 to 100% and is capped by the corresponding slider in the [settings](Settings).
 On the left side of the slider, there's a boost button. Please be careful with headset users.
 
 ***
