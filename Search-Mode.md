@@ -1,9 +1,9 @@
 ## This feature is not yet released.
 To enter the Search Mode, simply press the magnifying glass on the left sidebar.
-[Navigation](Navigation.png)
+![Navigation](Navigation.png)
 
 ### Controls
-[Overview](Overview.png)
+![Overview](Overview.png)
 
 ### Replay
 To stream a file, ```double-click``` it, click the ```play button``` or hit the ```enter key``` when selected.
