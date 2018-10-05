@@ -6,7 +6,7 @@ The Hotkey Editor is used to set hotkeys for the replay of a specific buttons.
 The menu is opened by clicking on the keyboard-icon on the [backside of a button](Button-Mode#edit-buttons).
 
 ### Controls
-![Hotkey Popup](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Hotkey-Popup.png)
+![Hotkey Popup](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Hotkey-Popup/Overview.png)
 The Editor offers you a textfield to enter the key you want to register.
 Modifier keys are detected automatically and will be displayed using the checkboxes.
 To overwrite those modifiers, you can (un-)check the boxes with your mouse.
