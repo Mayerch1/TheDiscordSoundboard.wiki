@@ -32,7 +32,7 @@ The default 30% means, that your stream is not getting louder than 30% of the ma
 ## Files
 
 ```Files``` contains following settings:
-[insert Image]
+![File Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings/Files.png)
 
 ### Media-Sources
 
