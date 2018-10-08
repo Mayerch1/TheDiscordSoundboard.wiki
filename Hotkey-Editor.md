@@ -1,5 +1,3 @@
-## This feature is not yet released.
-
 ### Overview
 
 The Hotkey Editor is used to set hotkeys for the replay of a specific buttons.
