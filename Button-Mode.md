@@ -1,4 +1,4 @@
-![Button Mode](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Button-Mode.png)
+![Button Mode](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Button-Mode/Button-Mode.png)
 
 ### Overview
 It is meant for fast access of various buttons and is therefore the 'most important' mode to begin with.
