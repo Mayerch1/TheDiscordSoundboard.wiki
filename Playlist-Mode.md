@@ -1,9 +1,9 @@
 ## This feature is not yet released.
 To enter the Playlist Mode, click the small playlist icon on the left sidebar.
-![Navigation](Navigation.png)
+![Navigation](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Playlist-Mode/Navigation.png)
 
 ### Controls
-![Overview](Overview.png)
+![Overview](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Playlist-Mode/Overview.png)
 
 This mode allows you to interact with your playlists.
 
