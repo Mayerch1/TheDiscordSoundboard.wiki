@@ -4,7 +4,7 @@ The UI constist of 3 control panels.
 * The Bottom Control Bar
 * The Avatar Badge
 
-![Overview](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Overview.png)
+![Overview](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/First-Overview/Overview.png)
 
 ***
 
@@ -33,7 +33,7 @@ This badge displays your avatar to make a fancy impression. <br/>
 The true use of this icon is only displayed once you click it.
 
 It will expand a channel list of all serves your bot is invited to.
-![Channel list](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/channelList.png)
+![Channel list](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/First-Overview/channelList.png)
 
 From here you can select a channel to join, if it differs from the channel you are currently in.
 
