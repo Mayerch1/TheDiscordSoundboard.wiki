@@ -8,6 +8,10 @@
 
 * [[Search Mode]]
 
+* [[Playlist Mode]]
+  * [[Overview]]
+  * [[Listview]]
+
 * [[Settings]]
 
 
