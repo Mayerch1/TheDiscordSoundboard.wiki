@@ -10,6 +10,7 @@ This wiki should help setting up The Discord Soundboard (TDS) and using it with 
 4. [All about the settings](Settings)
 5. [All about the Button Mode](Button-Mode)
 6. [All about the Search Mode](Search-Mode)
+7. [All about the Playlist Mode](Playlist-Mode)
 
 ## Versions
 
