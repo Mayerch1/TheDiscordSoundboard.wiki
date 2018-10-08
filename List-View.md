@@ -1,4 +1,3 @@
-## This feature is not yet released.
 To enter this view, enter the [Playlist Mode](Playlist-Mode) and select a list.
 
 ### Controls
