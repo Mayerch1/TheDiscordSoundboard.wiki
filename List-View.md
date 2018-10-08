@@ -2,7 +2,7 @@
 To enter this view, enter the [Playlist Mode](Playlist-Mode) and select a list.
 
 ### Controls
-![Overview](https://github.com/Mayerch1/TheDiscordSoundboard/tree/master/wiki/List-View/Overview.png)
+![Overview](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/List-View/Overview.png)
 
 ***
 
@@ -20,7 +20,7 @@ An additional way to add songs to the list (['Default Way'](Search-Mode#add-to-p
 The programm will determin which of them are supported files.
 
 ### Edit The List
-![Edit](https://github.com/Mayerch1/TheDiscordSoundboard/tree/master/wiki/List-View/Edit.png)
+![Edit](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/List-View/Edit.png)
 
 You can change the name and the thumbnail of the playlist.
 To save the list, make sure to hit the ```Apply``` Button.
