@@ -8,8 +8,8 @@ You need to create a bot at [this](https://discordapp.com/login?redirect_to=%2Fd
    * Click the button "Create Application"
    * Enter a name and description
    * Save all changes
-![Create New Application](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/createApplication.png)
-![Create Application 2](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/createApplication_2.png) 
+![Create New Application](createApplication.png)
+![Create Application 2](createApplication_2.png) 
 
 </br>
 
