@@ -1,11 +1,12 @@
 To enter the settings menu, press the gearwheel-icon on the left sidebar.
-![Enter The Settings Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings.png)
+
+![Enter The Settings Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings/Settings.png)
 
 ## Application
 
 ```Application``` contains following settings:
 
-![Application Settings](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings-Application.png)
+![Application Settings](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings/Settings-Application.png)
 
 ### Username
 This is your Discord username, not your nickname.
