@@ -10,7 +10,7 @@ The UI constist of 3 control panels.
 
 ### The Left Sidebar
 The left sidebar is used to navigate through the application.
-In version 2.0.0 it enables you to visit the [Button Mode](Button-Mode), the [Settings](Settings) and the About Page. More points are going to be added.
+You can visit the [Button Mode](Button-Mode), the [Search Mode](Search-Mode), the [Playlist-Mode](Playlist-Mode), the [Settings](Settings) and the About Page.
 
 ***
 
