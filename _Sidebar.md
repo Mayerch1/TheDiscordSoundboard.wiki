@@ -9,8 +9,7 @@
 * [[Search Mode]]
 
 * [[Playlist Mode]]
-  * [[Overview]]
-  * [[Listview]]
+  * [[List View]]
 
 * [[Settings]]
 
