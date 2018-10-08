@@ -5,6 +5,8 @@ To enter the Search Mode, simply press the magnifying glass on the left sidebar.
 ### Controls
 ![Overview](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/SearchMode/Overview.png)
 
+***
+
 ### Replay
 To stream a file, ```double-click``` it, click the ```play button``` or hit the ```enter key``` when selected.
 
