@@ -17,7 +17,6 @@ You need to create a bot at [this](https://discordapp.com/login?redirect_to=%2Fd
   * Select the 'bot' tab on the left panel
   * Click the 'add' button
   * Copy the token or remember it for later use
-  * Tick the 'Requires OAuth2 code' checkbox
   * Save those changes
   
 ![Create Bot](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Configure-The-Bot/createBot.png) 
