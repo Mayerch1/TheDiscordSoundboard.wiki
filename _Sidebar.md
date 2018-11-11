@@ -11,6 +11,8 @@
 * [[Playlist Mode]]
   * [[List View]]
 
+* [[Stream Mode]]
+
 * [[Settings]]
 
 
