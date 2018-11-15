@@ -15,7 +15,7 @@ By clicking the next-button (or hitting the enter key) after you entered a url o
 If you entered a not-link, it will search all Youtube videos and list the best matchin results.
 
 ### History
-If you play a video, its link will be stored on this sidebar. You can click it, to copy its details into the text field. If you prefer to replay it instantly, you can double-click it. 
+If you play a video, the link will be stored on this sidebar. You can click it, to copy its details back into the text field. If you prefer to replay it instantly, you can double-click it. 
 Right-clicking will bring up the Queue menu.
 
 ### Recommendations
