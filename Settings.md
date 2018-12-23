@@ -30,12 +30,32 @@ For this you can cap the volume to a specific percentage between 0 and 100.
 The default 30% means, that your stream is not getting louder than 30% of the maximum volume.
 (The decimal of this slider (30% -> 0.3) will be multiplied with the decimal of your normal volume slider at the bottom-right corner)
 
-## Files
+## Appearance
+```Appearance``` contains following settings:
+![Appearance Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings/Appearance.png)
 
+Here you can switch between the `light` and `dark` mode, by flipping the corresponding switch.
+You can also change the primary and accent colors, by pressing the buttons. A popup will offer you all options. Whenever you click on one color it will by directly applied to the application.
+
+## Modules
+```Modules``` contains following settings:
+![Module Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings/Modules.png)
+
+
+You can enable and disable some modules in this menu. By unchecking the module, the navigation entry will dissapear and you can no longer use this module. The same effect can be achieved by deleting the ```.dll``` of the modules in your installation folder. 
+As soon as you reenable the module, it will be loaded and you can continue using it.
+
+## Files
 ```Files``` contains following settings:
+
 ![File Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings/Files.png)
 
-### Media-Sources
-
+### Library Locations
 Here you can define all directories, which should be scanned by the bot.
 All music files within those folders will be shown in the [Search Mode](Search-Mode).
+
+### Supported File Extensions
+Here you can define all supported file extensions. This will determin the files the application searches in your ```Library Locations``` and it will enable you to drag and drop files of those types.
+
+Usually the list already contains all file extensions your computer supports but if you installed some extensions manually on your Windows OS, you can add the entry by yourself. You can also remove entries, if you no longer want them to be in your playlists.
+Note: This will not affect titles, which are already added to playlists.
