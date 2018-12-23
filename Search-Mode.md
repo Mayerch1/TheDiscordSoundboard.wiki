@@ -1,4 +1,5 @@
 To enter the Search Mode, simply press the magnifying glass on the left sidebar.
+
 ![Navigation](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/SearchMode/Navigation.png)
 
 ### Controls
