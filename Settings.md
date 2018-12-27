@@ -37,6 +37,14 @@ The default 30% means, that your stream is not getting louder than 30% of the ma
 Here you can switch between the `light` and `dark` mode, by flipping the corresponding switch.
 You can also change the primary and accent colors, by pressing the buttons. A popup will offer you all options. Whenever you click on one color it will by directly applied to the application.
 
+## Preferences
+```Preferences``` contains following settings:
+![Preferences Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings/Preferences.png)
+
+You can setup the page, which is going to be loaded on program launch. Whenever you disable a Module it will keep to the old choose and will further load this module until you switch it.
+If a Module cannot be loaded for any reasons, it will fallback to the [Button Mode](Button-Mode).
+
+[History Length](Playlist-Mode#open-history) and [Video History Length](Stream-Mode#history) are determing the amount of tracks/videos to save in the history. Whenever the slider is lowered below the current level, the tracks above the new limit will be removed at the next time the corresponding list is updated.
 ## Modules
 ```Modules``` contains following settings:
 ![Module Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings/Modules.png)
