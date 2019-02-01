@@ -70,3 +70,8 @@ Usually the list already contains all file extensions your computer supports but
 Note: This will not affect titles, which are already added to playlists.
 
 ## Setup
+
+You can restart the introduction sequence by clicking the corresponding button.
+This will only reset the data wich are newly entered into the upcoming windows.
+
+To reset all saved data, go into your [storage directory](#storage-directory) and delete the files you wish to remove.
