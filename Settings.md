@@ -53,6 +53,9 @@ If a Module cannot be loaded for any reasons, it will fallback to the [Button Mo
 You can enable and disable some modules in this menu. By unchecking the module, the navigation entry will dissapear and you can no longer use this module. The same effect can be achieved by deleting the ```.dll``` of the modules in your installation folder. 
 As soon as you reenable the module, it will be loaded and you can continue using it.
 
+## Modules
+
+
 ## Files
 ```Files``` contains following settings:
 
@@ -67,3 +70,5 @@ Here you can define all supported file extensions. This will determin the files 
 
 Usually the list already contains all file extensions your computer supports but if you installed some extensions manually on your Windows OS, you can add the entry by yourself. You can also remove entries, if you no longer want them to be in your playlists.
 Note: This will not affect titles, which are already added to playlists.
+
+## Setup
