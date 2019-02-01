@@ -45,6 +45,7 @@ You can setup the page, which is going to be loaded on program launch. Whenever 
 If a Module cannot be loaded for any reasons, it will fallback to the [Button Mode](Button-Mode).
 
 [History Length](Playlist-Mode#open-history) and [Video History Length](Stream-Mode#history) are determing the amount of tracks/videos to save in the history. Whenever the slider is lowered below the current level, the tracks above the new limit will be removed at the next time the corresponding list is updated.
+
 ## Modules
 ```Modules``` contains following settings:
 ![Module Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings/Modules.png)
@@ -52,9 +53,6 @@ If a Module cannot be loaded for any reasons, it will fallback to the [Button Mo
 
 You can enable and disable some modules in this menu. By unchecking the module, the navigation entry will dissapear and you can no longer use this module. The same effect can be achieved by deleting the ```.dll``` of the modules in your installation folder. 
 As soon as you reenable the module, it will be loaded and you can continue using it.
-
-## Modules
-
 
 ## Files
 ```Files``` contains following settings:
