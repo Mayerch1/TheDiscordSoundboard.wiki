@@ -15,7 +15,7 @@ To stream a file, ```double-click``` it, click the ```play button``` or hit the 
 The Search Mode is designed to search your complete media library for files.
 As the list can easily reach thousands of titles, you can type in a search term in the ```search-bar``` and the files will be filtered for ```Title```, ```Author```, ```Album``` and ```Genre```.
 
-As long as two ore more titles are selected, a ```selection-bar``` will appear just below the search-bar.
+As long as two ore more titles are selected, a ```selection-bar``` will appear just next to the search-bar.
 Here you can add all files into the queue, or to a playlist. For functionality check the [context menu](Search-Mode#Context-Menu).
 
 If you want to apply the same actions a single file, you can use the Context Menu.
