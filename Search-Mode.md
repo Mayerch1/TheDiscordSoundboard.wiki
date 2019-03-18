@@ -22,11 +22,14 @@ If you want to apply the same actions a single file, you can use the Context Men
 
 ### Context Menu
 To open the menu, click on the ```three dots``` ore ```right-click``` a file.
+This menu is consistent on all streamable objects over all existing modes. (Note that some objects cannot be added to a playlist.)
+
 ![Context Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/SearchMode/Context-Menu.png)
+
 
 #### Add to queue
 This will add the file(s) into the priority queue.
-That means, in case a playlist is running, this file(s) will get played first.
+In case a playlist is running, this file(s) will get played first.
 
 #### Add to playlist...
 This adds the file(s) to a [playlist](Playlist-Mode). When hovering over this entry, the context menu will reveal all existing playlists and a option to create a new one.
