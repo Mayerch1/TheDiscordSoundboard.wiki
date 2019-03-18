@@ -1,6 +1,7 @@
 ### How to create a Discord Bot
 
 ---
+__Important:__ With version 2.3.0 or newer, the application features instruction for creating the bot within a small installation guide.
 
 You need to create a bot at [this](https://discordapp.com/login?redirect_to=%2Fdevelopers%2Fapplications%2Fme) page, following the steps below.
 
