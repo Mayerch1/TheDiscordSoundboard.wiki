@@ -1,17 +1,9 @@
-Under construction
+On first startup, TDS will launch a __installation guide__ ([settings menu](Settings) for all versions previous to 2.3.0).
 
-On first startup, TDS will launch into the [settings menu](Settings).
+The installer will show a step by step manual for creating and inviting your own bot.
+When successfull, it will ask you to enter your ```Token``` and ```Username```. You can change all entered values in the [settings menu](Settings) at any given time. 
 
-Here, you need to enter your ```Token``` and specify your ```Username```.
-
-The ```Token``` is needed for any interaction with the Dicsord-API.
-Please notice, that the dicsord servers do need a moment to process a login request.
-This means after startup, it takes up to 5 seconds until the bot is logged in.
-You can get your token following [this steps](Configure-The-Bot)
-
-The ```Username``` is needed for auto-connecting into the channel you are speaking to.
-Without a valid username, the bot can't connect, unless you specify a channel in the menu at the top-right corner.
-The username is also used to resolve and display your avatar at this corner
+In the settings you will find an option to restart the installation guide.
 
 
 
