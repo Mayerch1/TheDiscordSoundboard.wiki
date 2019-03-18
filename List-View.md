@@ -15,8 +15,8 @@ As one title has reached it's end, the next one will be enqueued.
 You can sort your list using ```drag and drop```.
 To delete songs, select them and hit your ```delete key```.
 
-An additional way to add songs to the list (['Default Way'](Search-Mode#add-to-playlist)), simply drag files from your file system.
-The programm will determin which of them are supported files.
+Besides using the right click menu (['Default Way'](Search-Mode#add-to-playlist)) to add files to a list, you can simply drag and drop files from every place of your pc.
+The programm will determin which of them are supported files (adjustable in the settings menu).
 
 ### Edit The List
 ![Edit](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/List-View/Edit.png)
