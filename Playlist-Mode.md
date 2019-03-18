@@ -10,8 +10,8 @@ This mode allows you to interact with your playlists.
 ***
 
 ### Create Playlist
-By clicking the corresponding button, the same Popup as [here](List-View#Edit-The-List) will open.
-Here you can create a playlist, name it and change the image.
+By clicking the corresponding button, the same Popup as seen [here](List-View#Edit-The-List) will open.
+You can create a playlist, name it and change the image.
 
 ### Open Playlist
 By clicking one of the buttons, the selected playlist will be [opened](List-View).
@@ -19,5 +19,5 @@ This page explains all of it
 
 ### Open History
 This will [open](List-View) a playlist with the last 50 files you streamed. 
-You can edit it, but any song after the 50th will be removed from the list.
+You can edit it, but any song after the 50th will be removed from the list. The number of stored files can be adjusted in the settings menu.
 
