@@ -1,6 +1,6 @@
 * [[Home]]
-  * [[Configure The Bot]]
   * [[First Startup]]
+  * ([[Configure The Bot]])
   * [[First Overview]]
 
 * [[Button Mode]]
