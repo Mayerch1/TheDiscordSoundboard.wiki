@@ -14,8 +14,8 @@ By clicking the next-button (or hitting the enter key) after you entered a url o
 
 If you entered a not-link, it will search all Youtube videos and list the best matchin results.
 
-### v 2.4.0 and above
-The used library supports over [100 different sites](https://ytdl-org.github.io/youtube-dl/supportedsites.html). If you enter a non-youtube link it, might take a moment until thumbnail and title are displayed. This is due to higher processing time of the method used for non-youtube sites.
+### v2.4.0 and above
+The used library supports over [100 different sites [external]](https://ytdl-org.github.io/youtube-dl/supportedsites.html). If you enter a non-youtube link it, might take a moment until thumbnail and title are displayed. This is due to higher processing time of the method used for non-youtube sites.
 
 ### History
 If you play a video, the link will be stored on this sidebar. You can click it, to copy its details back into the text field. If you prefer to replay it instantly, you can double-click it. 
