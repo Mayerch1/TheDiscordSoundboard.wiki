@@ -48,6 +48,7 @@ If a Module cannot be loaded for any reasons, it will fallback to the [Button Mo
 
 ## Modules
 ```Modules``` contains following settings:
+
 ![Module Menu](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Settings/Modules.png)
 
 
