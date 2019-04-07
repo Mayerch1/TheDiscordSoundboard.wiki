@@ -13,6 +13,8 @@
 
 * [[Stream Mode]]
 
+* [[Device Mode]]
+
 * [[Settings]]
 
 
