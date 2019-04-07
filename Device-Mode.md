@@ -3,6 +3,7 @@ To enter the Device Mode, click the pipe icon on the left sidebar.
 ![Nagigation](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Device-Mode/Navigation.png)
 
 ### Controls
+
 ![Overview](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Device-Mode/Overview.png)
 
 This mode allows you, to pass/pipe any audio source into the Soundboard. This includes your microphone, your local loopback device (mostly labeled ```Stereomix```), or installed devices like ```VCable```.
