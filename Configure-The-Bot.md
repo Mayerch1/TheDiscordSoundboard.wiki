@@ -6,9 +6,9 @@ __Important:__ With version 2.3.0 or newer, the application features instruction
 You need to create a bot at [this](https://discordapp.com/login?redirect_to=%2Fdevelopers%2Fapplications%2Fme) page, following the steps below.
 
 1. Create the application
-   * Click the button "Create Application"
-   * Enter a name and description
-   * Save all changes
+  * Click the button "Create Application"
+  * Enter a name and description
+  * Save all changes
 ![Create New Application](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Configure-The-Bot/createApplication.png)
 ![Create Application 2](https://github.com/Mayerch1/TheDiscordSoundboard/tree/master/wiki/Configure-The-Bot/createApplication_2.png) 
 
@@ -25,18 +25,18 @@ You need to create a bot at [this](https://discordapp.com/login?redirect_to=%2Fd
 
 
 3. Generate a 'OAuth2 URL'
-   * Select the 'OAuth2' tab on the left panel
-   * Tick the 'bot' checkbox in the scope fields
-   * Select at least 'View Channels', 'Connect' and 'Speak' in the upcomming permissions field
-   * Open the URL inbetween the to fields, to invite the bot
+  * Select the 'OAuth2' tab on the left panel
+  * Tick the 'bot' checkbox in the scope fields
+  * Select at least 'View Channels', 'Connect' and 'Speak' in the upcomming permissions field
+  * Open the URL inbetween the to fields, to invite the bot
    
 ![Create OAuth](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Configure-The-Bot/generateOAuth.png) 
 ![Create OAuth 2](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Configure-The-Bot/generateOAuth_2.png) 
 
      
 4. Invite it
-   * Select the Server to join
-   * Authorize the bot
+  * Select the Server to join
+  * Authorize the bot
    
 ![Invite](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Configure-The-Bot/inviteBot.png) 
 
