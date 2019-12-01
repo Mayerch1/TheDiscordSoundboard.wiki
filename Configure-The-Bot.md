@@ -40,4 +40,4 @@ You need to create a bot at [this](https://discordapp.com/login?redirect_to=%2Fd
    
 ![Invite](https://github.com/Mayerch1/TheDiscordSoundboard/blob/master/wiki/Configure-The-Bot/inviteBot.png) 
 
-You might also take a look at [this](https://github.com/reactiflux/discord-irc/wiki/Configure-The-Bot/Creating-a-discord-bot-&-getting-a-token) useful instruction
+You might also take a look at [this](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) useful instruction
